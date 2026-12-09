@@ -1,30 +1,44 @@
-## Hi 👋 I'm Abdinor
+## Hi 👋 I'm Abdinor Mohamed
 
-💻 Aspiring Software Developer  
-📚 Learning JavaScript, Dart & Backend Development  
-🚀 Building my skills step by step  
-
----
-
-### 🛠️ Tech Stack
-- JavaScript
-- Dart
-  
+📊 **Data Analyst & Aspiring Software Developer**  
+🔍 Turning raw data into actionable business insights using **SQL, Python, Power BI, and Excel**  
+💻 Building practical data analytics and software projects step by step  
 
 ---
 
-### 📂 Learning Repositories
-- 📘 learning-javascript
-- 🎯 learning-dart
+### 🛠️ Tech Stack & Tools
+
+**Data Analytics & Databases:**
+- **SQL & Databases:** MariaDB, MySQL, DBeaver
+- **Programming & Analysis:** Python (Pandas, NumPy, Jupyter)
+- **Business Intelligence:** Power BI, Microsoft Excel
+
+**Software Development:**
+- **Languages:** JavaScript, Dart
+
+---
+
+### 🌟 Featured Projects
+
+- **[SomLink Telecom — Customer Churn Analysis (SQL & MariaDB)](https://github.com)**  
+  Designed a 5-table relational telecom database, generated 1,000+ synthetic customer records using Recursive CTEs, and uncovered key drivers of customer churn and revenue loss.
+
+---
+
+### 📚 Learning Repositories
+- 🔹 `learning-javascript`
+- 🎯 `learning-dart`
+- learning data analysis
 
 ---
 
 ### 🎯 Goals
-- Master JavaScript fundamentals
-- Learn Dart & move into Flutter
-- Build real-world projects
-- Become a Full-Stack Developer
+- Build end-to-end **Data Analytics & Business Intelligence** portfolio projects
+- Master **SQL, Python, and Power BI** for real-world decision-making
+- Expand software engineering skills in **JavaScript, Dart, and Flutter**
 
 ---
 
-📫 **Always learning. Always building.**
+📫 **Connect with me:** [LinkedIn](https://linkedin.com)
+
+🚀 **Always learning. Always building.**
